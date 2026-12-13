@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "مغامرات بوظا",
+  "short_name": "بوظا",
+  "description": "لعبة منصات وتصويب على ضفاف النيل — وجه بوظا الحقيقي، أسلحة بالتدريج، ودكان عم أحمد المخيف.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0b0a14",
+  "theme_color": "#0b0a14",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "icons/shot-title.png", "sizes": "1280x720", "type": "image/png", "label": "شاشة البداية" },
+    { "src": "icons/shot-shop.png", "sizes": "1280x720", "type": "image/png", "label": "دكان عم أحمد" }
+  ]
+}
